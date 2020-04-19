@@ -8,7 +8,7 @@
         - 安装插件
     - 客户端
         - Linux
-        - [Mac](sonarqube/Mac.md)
-        - [docker](sonarqube/docker-clinet.md)
+        - [Mac](Mac.md)
+        - [docker](docker-clinet.md)
 - gogs
-    - [安装](gogs/gogs安装细节说明.md)
+    - [安装](gogs安装细节说明.md)
